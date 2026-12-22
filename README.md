@@ -8,7 +8,7 @@
   <a href="https://github.com/tharuka-samarakoon/pocket-eka-downloads/releases"><strong>↓ Download for Android</strong></a>
   · Android 8.0+ · Version 1.0.0
 </p>
-<p align="center"><sub>Preview images show sample data from an earlier build.</sub></p>
+<p align="center"><sub>Preview images show sample data.</sub></p>
 
 ## A clearer picture of your money
 
@@ -25,7 +25,7 @@
 2. Open the downloaded file on Android. If prompted, allow your browser to install this APK. You can turn that permission off afterward.
 3. Sign up with your **email address**.
 
-> **Notes:** Accounts use an email address only; sign-up and password reset send an email code. Used a test build before? Back up in Settings → Backup & Restore, uninstall it, then install 1.0.0 (it uses a new signing key). Reminders are local Android notifications. Pocket එක does not process payments or sync budgets across devices. There is no iPhone download here.
+> **Notes:** Accounts use an email address only; sign-up and password reset send an email code. Reminders are local Android notifications. Pocket එක does not process payments or sync budgets across devices. There is no iPhone download here.
 
 ## Credits
 
