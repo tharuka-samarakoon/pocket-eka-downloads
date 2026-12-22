@@ -6,7 +6,7 @@
 <p align="center"><strong>A daily budgeting app for young adults, made in Sri Lanka.</strong></p>
 <p align="center">
   <a href="https://github.com/tharuka-samarakoon/pocket-eka-downloads/releases"><strong>↓ Download Android beta</strong></a>
-  · Android 8.0+ · Version 3.4.6
+  · Android 8.0+ · Version 3.4.7
 </p>
 <p align="center"><sub>Preview images show sample data from an earlier build.</sub></p>
 
@@ -25,7 +25,7 @@
 2. Open the downloaded file on Android. If prompted, allow your browser to install this APK. You can turn that permission off afterward.
 3. Sign up using **Email**. Try the beta with non-sensitive data.
 
-> **Beta notes:** Email verification has worked in testing. Phone SMS delivery is still being checked. Reminders are local Android notifications. Pocket එක does not process payments or sync budgets across devices. There is no iPhone download here.
+> **Beta notes:** Sign-up and password reset use email codes. Phone SMS codes were removed in 3.4.7. Coming from 3.4.6? Back up in Settings → Backup & Restore, uninstall, then install 3.4.7 (it uses a new signing key). Reminders are local Android notifications. Pocket එක does not process payments or sync budgets across devices. There is no iPhone download here.
 
 ## Credits
 
