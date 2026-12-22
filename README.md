@@ -29,6 +29,6 @@
 
 ## Credits
 
-Pocket එක began as **Group 9’s UI/UX project**. **Supuni** led the team and designed the app’s UI. **Nuha** designed the sign-up screens. **Sethmi** ran the user survey. **Parindi** worked on the report and presentation, and **Nadeeka** helped with the presentation. The rest of Group 9 contributed feedback. Tharuka Samarakoon later developed the working app and backend.
+Pocket එක began as **Group 9’s UI/UX project**. **Supuni** led the team and designed the app’s UI. **Nuha** designed the sign-up screens. **Sethmi** ran the user survey. **Parindi** worked on the report and presentation, and **Nadeeka** helped with the presentation. Tharuka Samarakoon designed the Analyze screens and later developed the working app and backend.
 
 This repository distributes the Android beta. App source is stored separately.
